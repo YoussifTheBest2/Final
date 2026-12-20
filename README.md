@@ -25,6 +25,8 @@ https://colab.research.google.com/drive/1Q2_UnhWXmeAtuI-XTcYX9VUOPPUpc05I?usp=sh
 - Pedestrian signals and brake lights can cause false detections (though it is very rare)
 
 # Final Note
+The pretrained version is the main one and its the file that i spent the most time working on but i also made the trained version to prove that i can build and use both.
+
 Almost all the problems can be solved by altering the premade variables / sliders in the streamlit / jupiter file
 
 Thank you for checking out and reviewing my project
