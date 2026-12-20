@@ -15,7 +15,8 @@ streamlit run app.py
 The models download automatically on first run.
 
 ## Notebook
-https://colab.research.google.com/github/YoussifTheBest2/Final/blob/main/Copy_of_Final.ipynb
+https://colab.research.google.com/github/YoussifTheBest2/Final/blob/main/Final%20(Pretrained%20Version).ipynb
+https://colab.research.google.com/drive/1Q2_UnhWXmeAtuI-XTcYX9VUOPPUpc05I?usp=sharing
 
 ## Limitations
 - The main model was trained on San Diego data, so other regions and cameras may do worse.
