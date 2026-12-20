@@ -10,7 +10,7 @@ Detects traffic lights in dashcam images and videos and shows their state (red, 
 ## Run the app
 ```
 pip install -r requirements.txt
-streamlit run main.py
+streamlit run app.py
 ```
 The models download automatically on first run.
 
